@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="rrr.css"> <title>Contato - Carros Esportivos</title>
+</head>
+<body>
+    
+<main id="meuCartao">
+    <h1>FALE CONOSCO</h1>
+    
+    <div class="campo-mensagem">
+        <label for="textoUsuario" style="display:block; margin-bottom:10px; color:#ff4500;">Sua Mensagem:</label>
+        <textarea id="textoUsuario" placeholder="Digite aqui sua mensagem..." rows="4"></textarea>
+    </div>
+
+    <button id="btnEnviar" onclick="enviarMensagem()">ENVIAR CONTATO</button>
+    
+    <div id="feedback" style="margin-top: 20px; font-weight: bold;"></div>
+</main>
+
+<script>
+function enviarMensagem() {
+    // 1. Pega o texto que você escreveu
+    const mensagemEscrita = document.getElementById("textoUsuario").value;
+    const feedback = document.getElementById("feedback");
+    const cartao = document.getElementById("meuCartao");
+
+    // 2. Verifica se não está vazio
+    if (mensagemEscrita.trim() === "") {
+        alert("⚠️ Por favor, escreva algo antes de acelerar!");
+        return;
+    }
+
+    // 3. Efeito Visual de Sucesso (Verde)
+    cartao.style.borderColor = "#00ff00";
+    cartao.style.boxShadow = "0 0 25px rgba(0, 255, 0, 0.6)";
+    
+    // 4. Mostra o que foi "enviado" na página
+    feedback.innerHTML = `🚀 Enviado com sucesso!<br><span style="color:#ccc; font-weight:normal;">"${mensagemEscrita}"</span>`;
+    
+    // 5. Limpa a caixa de texto
+    document.getElementById("textoUsuario").value = "";
+
+    console.log("Mensagem enviada: " + mensagemEscrita);
+}
+</script>
+
+</body>
+</html>

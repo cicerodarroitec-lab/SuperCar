@@ -1,0 +1,82 @@
+/* Configurações Gerais */
+body {
+    background-color: #0a0a0a; /* Fundo preto desportivo */
+    color: #ffffff;            /* Texto branco */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;            /* Centraliza o conteúdo na vertical */
+}
+
+/* Estilização do Bloco Principal (Main) */
+main {
+    background-color: #1a1a1a; /* Cinza escuro para contraste */
+    border: 2px solid #ff4500;  /* Borda laranja vibrante */
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 69, 0, 0.4); /* Efeito de brilho (Glow) */
+    width: 80%;
+    max-width: 500px;
+    padding: 40px !important;   /* O !important garante que sobrescreva o estilo inline */
+}
+
+/* Título (Fale Conosco) */
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Parágrafos (E-mail e Instagram) */
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #cccccc;           /* Cinza claro para os textos secundários */
+    border-bottom: 1px dashed #333; /* Linha subtil entre as informações */
+    padding-bottom: 10px;
+}
+
+/* Destaque para os links/informações */
+p b, p strong {
+    color: #ff4500;
+}
+
+/* Efeito de Hover (Passar o rato no bloco) */
+main:hover {
+    transform: scale(1.02);   /* Aumenta ligeiramente o tamanho */
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 30px rgba(255, 69, 0, 0.6);
+}
+textarea {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    border: 1px solid #ff4500;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    resize: none; /* Impede o usuário de deformar a caixa */
+}
+
+textarea:focus {
+    box-shadow: 0 0 10px #ff4500;
+}
+
+#btnEnviar {
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+#btnEnviar:hover {
+    background-color: #e63e00;
+    transform: translateY(-2px);
+}
